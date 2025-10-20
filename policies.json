@@ -1,0 +1,19 @@
+{
+    "target_prefix": "203.0.113.0/24",
+    "policy_rotation": [
+      {
+        "name": "PreferPeer1",
+        "preferred_peer": "Peer1",
+        "local_pref": 200,
+        "expected_next_hop": "10.1.1.1"
+      },
+      {
+        "name": "PreferPeer2",
+        "preferred_peer": "Peer2",
+        "local_pref": 200,
+        "expected_next_hop": "10.2.2.2"
+      }
+    ],
+    "convergence_wait_seconds": 120
+  }
+  
